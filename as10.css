@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  justify-content: space-between;
+  background: #fff;
+  padding: 10px 25px;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-area img {
+  width: 55px;
+}
+
+.logo-area h1 {
+  font-size: 14px;
+  color: #2ecc71;
+  margin: 0;
+}
+
+
+.menu {
+  display: flex;
+  gap: 37px;
+  margin-left: auto; 
+  margin-right: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.conteudo {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.card-produto {
+    background: #fff;
+    width: 80%;
+    max-width: 900px;
+    padding: 30px;
+    display: flex;
+    border-radius: 10px;
+    gap: 40px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.imagem img {
+    width: 320px;
+}
+
+.info h1 {
+    margin: 0;
+}
+
+.preco {
+    font-size: 26px;
+    margin: 10px 0;
+    font-weight: bold;
+    color: #0ca86e;
+}
+
+.preco span {
+    font-size: 16px;
+    color: #555;
+}
+
+.descricao {
+    margin: 10px 0 20px 0;
+    color: #555;
+    max-width: 450px;
+}
+
+.selecionar {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.btn-alugar {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2ecc71;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-alugar:hover {
+  background: #27b864;
+}
+
+@media (max-width: 768px) {
+    .card-produto {
+        flex-direction: column;
+        text-align: center;
+    }
+}

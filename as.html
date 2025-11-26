@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bike Rental - Login e Cadastro</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      width: 850px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      overflow: hidden;
+    }
+
+    .esquerda {
+      background-size: cover;
+      color: #fff;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .esquerda img {
+      width: 450px;
+      margin-bottom: 20px;
+    }
+
+    .direita {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .logo {
+      width: 100px;
+      margin-bottom: 15px;
+    }
+
+    .formulario {
+      width: 100%;
+      max-width: 300px;
+    }
+
+    .formulario input {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      outline: none;
+    }
+
+    .formulario button {
+      width: 100%;
+      background: #2ecc71;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 20px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    .formulario p {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    .formulario label a {
+      cursor: pointer;
+      color: #2ecc71;
+    }
+
+    .lembrar, .termos {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      cursor: pointer;
+      margin-top: 5px;
+    }
+
+    .lembrar input, .termos input {
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    #alternar {
+      display: none;
+    }
+
+    .cadastro {
+      display: none;
+    }
+
+    #alternar:checked ~ .direita .login {
+      display: none;
+    }
+
+    #alternar:checked ~ .direita .cadastro {
+      display: block;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="esquerda">
+      <img src="unnamed.jpg" alt="Bike Rental">
+    </div>
+
+    <input type="checkbox" id="alternar">
+    
+    <div class="direita">
+      <img src="logobike.png" alt="Logo Bike Rental" class="logo">
+
+      <div class="formulario login">
+        <h2>Entrar</h2>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Senha" required>
+
+        <label class="lembrar">
+          <input type="checkbox">
+          <span>Lembrar-me</span>
+        </label>
+
+        <button onclick="window.location.href='http://127.0.0.1:5500/as2.html#'">Entrar</button>
+        <p>Não tem conta? <label for="alternar">Cadastre-se</label></p>
+      </div>
+      
+      <div class="formulario cadastro">
+        <h2>Cadastrar</h2>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Usuário" required>
+        <input type="password" placeholder="Senha" required>
+        <input type="password" placeholder="Confirmar senha" required>
+
+        <label class="termos">
+          <input type="checkbox" required>
+          <span>Aceito os termos</span>
+        </label>
+
+        <button onclick="window.location.href='http://127.0.0.1:5500/as2.html#'">Cadastrar</button>
+        <p>Já tem conta? <label for="alternar">Entrar!</label></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+

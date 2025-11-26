@@ -1,0 +1,158 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  justify-content: space-between;
+  background: #fff;
+  padding: 10px 25px;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-area img {
+  width: 55px;
+}
+
+.logo-area h1 {
+  font-size: 14px;
+  color: #2ecc71;
+  margin: 0;
+}
+
+.menu {
+  display: flex;
+  gap: 37px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.mapa-container {
+  display: flex;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.mapa-area {
+  width: 60%;
+}
+
+.mapa-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.bike-info {
+  width: 40%;
+  height: 60%;
+  background: #2ecc71;
+  padding: 15px;    
+  margin-left: 20px;
+  border-radius: 15px;
+  color: #fff;
+}
+
+.bike-card {
+  background: #fff;
+  padding: 12px;    
+  border-radius: 15px;
+  text-align: center;
+  color: #000;
+}
+
+.aguarde-msg {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;  
+  text-align: center; 
+}
+
+
+.dados {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.bike-card img {
+  width: 140px;
+  margin-bottom: 10px;
+}
+
+.footer {
+  background: #0f0f0f;
+  color: #ccc;
+  padding: 50px 40px 20px;
+  margin-top: 60px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-col {
+  flex: 1 1 250px;
+  margin: 15px;
+}
+
+.footer-col h2,
+.footer-col h3 {
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  color: #bdbdbd;
+  margin: 6px 0;
+}
+
+.footer hr {
+  border: 0;
+  height: 1px;
+  background: #333;
+  margin: 30px 0;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 14px;
+  color: #bdbdbd;
+}
+
+@media (max-width: 768px) {
+  .mapa-container {
+    flex-direction: column;
+  }
+
+  .bike-info {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
